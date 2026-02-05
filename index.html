@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Forge JDR</title>
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="apple-touch-icon" href="icon.png">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>LA FORGE</h1>
+        <nav class="tabs-nav">
+            <button onclick="openTab('tab-scenario')" class="tab-btn active" id="btn-scenario">📜 Scénario</button>
+            <button onclick="openTab('tab-personnages')" class="tab-btn" id="btn-personnages">👥 Persos</button>
+            <button onclick="toggleFullScreen()" class="tab-btn" style="flex:0; padding:10px;">📺</button>
+        </nav>
+    </header>
+
+    <main>
+        <div id="tab-scenario" class="tab-content">
+            <button onclick="rollAll()" class="main-roll">GÉRER L'AVENTURE</button>
+            <div class="cards-grid">
+                <div class="card" id="card-accroche">
+                    <div class="card-header">Accroche <button onclick="toggleLock('accroche')" class="lock-btn">🔓</button></div>
+                    <div class="card-body" id="accroche">...</div>
+                </div>
+                <div class="card" id="card-objectif">
+                    <div class="card-header">Objectif <button onclick="toggleLock('objectif')" class="lock-btn">🔓</button></div>
+                    <div class="card-body" id="objectif">...</div>
+                </div>
+                <div class="card" id="card-lieu">
+                    <div class="card-header">Lieu <button onclick="toggleLock('lieu')" class="lock-btn">🔓</button></div>
+                    <div class="card-body" id="lieu">...</div>
+                </div>
+                <div class="card" id="card-ennemi">
+                    <div class="card-header">Ennemi <button onclick="toggleLock('ennemi')" class="lock-btn">🔓</button></div>
+                    <div class="card-body" id="ennemi">...</div>
+                </div>
+                <div class="card" id="card-twist">
+                    <div class="card-header">Twist <button onclick="toggleLock('twist')" class="lock-btn">🔓</button></div>
+                    <div class="card-body" id="twist">...</div>
+                </div>
+            </div>
+            <div style="margin-top:15px; text-align:center;">
+                <select id="themeSelector" style="background:#111; color:white; border:1px solid #333; padding:5px;">
+                    <option value="fantasy">Médiéval Fantastique</option>
+                </select>
+            </div>
+        </div>
+
+        <div id="tab-personnages" class="tab-content" style="display:none;">
+            <div class="char-header-top">
+                <h2 style="color:#d32f2f; margin:0;">Compagnie</h2>
+                <button onclick="addCharacter()" class="add-btn">+ Ajouter</button>
+            </div>
+            <div id="char-list" class="char-container"></div>
+        </div>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>

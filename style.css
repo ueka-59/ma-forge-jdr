@@ -1,0 +1,28 @@
+body { background:#050505; color:#e0e0e0; font-family:sans-serif; margin:0; padding:15px; overflow-x:hidden; }
+header h1 { text-align:center; color:#d32f2f; margin:10px 0; letter-spacing:2px; }
+
+.tabs-nav { display:flex; justify-content:center; margin-bottom:20px; border-bottom:2px solid #1a1a1a; position:sticky; top:0; background:#050505; z-index:100; }
+.tab-btn { background:none; color:#666; padding:15px 10px; border:none; cursor:pointer; flex:1; font-weight:bold; }
+.tab-btn.active { background:#d32f2f; color:white; border-radius:8px 8px 0 0; }
+
+.main-roll { width:100%; padding:18px; background:#b71c1c; border:none; color:white; font-size:16px; font-weight:bold; border-radius:8px; margin-bottom:15px; cursor:pointer; }
+.cards-grid { display:grid; gap:10px; }
+.card { background:#111; border:1px solid #222; padding:15px; border-left:5px solid #d32f2f; border-radius:5px; }
+.card-header { color:#d32f2f; font-size:11px; display:flex; justify-content:space-between; margin-bottom:5px; font-weight:bold; text-transform:uppercase; }
+.card.locked { border-left-color: #ff1744; background: #161616; }
+
+.char-header-top { display:flex; justify-content:space-between; align-items:center; margin-bottom:15px; }
+.add-btn { background:#2e7d32; color:white; border:none; padding:10px 20px; border-radius:5px; font-weight:bold; cursor:pointer; }
+.char-card { background:#0f0f0f; border:1px solid #222; border-radius:12px; padding:15px; margin-bottom:15px; display:flex; gap:15px; box-shadow: 0 4px 10px rgba(0,0,0,0.5); }
+.char-card img.main-pion { width:80px; height:80px; border-radius:50%; border:3px solid #d32f2f; background:#1a1a1a; cursor:pointer; object-fit: cover; }
+.pv-controls { display:flex; align-items:center; gap:15px; margin:10px 0; }
+.pv-controls button { width:40px; height:40px; background:#333; color:white; border:none; border-radius:5px; font-size:20px; cursor:pointer; }
+.inv-box { background:#000; padding:10px; border-radius:8px; border:1px solid #111; width:100%; box-sizing: border-box; }
+.inv-list { display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; min-height:45px; }
+.notes-area { width:100%; background:none; border:none; color:#999; font-size:16px; margin-top:10px; border-top:1px solid #1a1a1a; padding-top:10px; min-height:80px; outline:none; }
+
+@media (max-width: 600px) {
+    .char-card { flex-direction:column; align-items:center; text-align:center; }
+    .tab-btn { font-size: 13px; }
+    .main-roll { font-size: 18px; }
+}
